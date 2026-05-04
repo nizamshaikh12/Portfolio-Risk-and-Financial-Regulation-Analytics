@@ -77,8 +77,3 @@ Using a 10-asset equity portfolio (e.g. CRM, CSCO, GS, JPM, MCD, META, MSFT, NFL
 ## Author
 
 **Mohd Nizam Nasir Shaikh**
-
-MSc Financial Technology — National College of Ireland, Dublin
-
-LinkedIn: https://www.linkedin.com/in/nizam-shaikh-90b737199  
-GitHub: https://github.com/nizamshaikh12
